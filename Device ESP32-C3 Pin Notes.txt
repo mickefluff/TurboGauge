@@ -1,0 +1,11 @@
+Device	ESP32-C3    Pin	        Notes
+
+VCC (Display)	    3.3V	Do not connect to 5V
+GND (Display)	    GND	    Common ground with ESP32
+SCK / CLK	        10	    SPI Clock
+SDA / MOSI          9	    SPI Data
+DC	                7	    Data/Command pin
+CS	                6       Chip select
+RST	                8       Reset
+Analog Pressure	    3	    Connect sensor output
+Theme Button	    4	    Connect other side to GND, uses INPUT_PULLUP
